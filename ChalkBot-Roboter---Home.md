@@ -1,5 +1,5 @@
 # Semesterprojekt SS2022 - vorübergehende Dokumentation 
-In dem Projekt für Sommersemester 2022 wurden die folgenden Ideen ausführlich besprochen darunter:
+In dem Projekt für Sommersemester 2022 wurden die folgenden Ideen ausführlich besprochen, darunter sind:
 * _ChalkBot_ mittels Gamepad Controller auf _RaspberryPi 4/Nano_ zu steuern
 * _Arduino_ und Gamepad Controller 
 * Simulationsoberfläche bzw. GUI noch präziser entwerfen und nachrüsten
