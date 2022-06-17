@@ -11,9 +11,6 @@ Mit Hilfe des Raspi-Config Tools die Verbindung mit dem WLAN einstellen, der Lin
 ## Troubleshooting
 Wenn Sie Probleme mit Ihrer SD-Karte haben:
 Stellen Sie sicher, dass Sie eine echte SD-Karte verwenden. Der beste Weg, gefälschte SD-Karten zu vermeiden, besteht darin, immer bei einem seriösen Anbieter zu kaufen.
-Stellen Sie sicher, dass Sie ein qualitativ hochwertiges Netzteil verwenden: Wir empfehlen die Verwendung eines offiziellen Raspberry Pi-Netzteils. 
-Auch das Kabel vom Netzteil zum Raspberry Pi kann Probleme bereiten. Dies liegt normalerweise am Widerstand der Drähte im USB-Stromkabel; Um Geld zu sparen, enthalten USB-Kabel so wenig Kupfer wie möglich, was zu einem Spannungsabfall über dem Kabel führt.
-
-Stellen Sie sicher, dass Sie das Betriebssystem ordnungsgemäß herunterfahren, bevor Sie den Raspberry Pi ausschalten.
+Stellen Sie sicher, dass Sie ein qualitativ hochwertiges Netzteil verwenden: es wird empfohlen die Verwendung eines offiziellen Raspberry Pi-Netzteils. Auch das Kabel vom Netzteil zum Raspberry Pi kann Probleme bereiten. Dies liegt normalerweise am Widerstand der Drähte im USB-Stromkabel; Um Geld zu sparen, enthalten USB-Kabel so wenig Kupfer wie möglich, was zu einem Spannungsabfall über dem Kabel führt. Stellen Sie sicher, dass Sie das Betriebssystem ordnungsgemäß herunterfahren, bevor Sie den Raspberry Pi ausschalten.
 
 In diesem [Forum](https://forums.raspberrypi.com/) kann man Hilfe bei der Einrichtung Raspberry Pi erhalten.
